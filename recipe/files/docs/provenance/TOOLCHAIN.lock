@@ -4,10 +4,15 @@
       "min_version": "5.38.2-3.2ubuntu0.7",
       "package": "perl-base",
       "reason": "USN-9006-1: perl-base 5.38.2-3.2ubuntu0.6 -> 5.38.2-3.2ubuntu0.7"
+    },
+    {
+      "min_version": "2.6.1-2ubuntu0.7",
+      "package": "libexpat1",
+      "reason": "USN-9196-1: libexpat1 2.6.1-2ubuntu0.6 -> 2.6.1-2ubuntu0.7"
     }
   ],
   "build_method": "source-rebuild-java",
-  "chain_id": 1171,
+  "chain_id": 1280,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -75,9 +80,9 @@
     ],
     "ref": "4.4.0-rc4",
     "repo": "https://github.com/apache/kafka",
-    "source_date_epoch": 1795200585,
+    "source_date_epoch": 1795644291,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 4.4.0-CE-ubuntu24.04-r7 was cut (2026-11-20T18:49:45Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 1156b2752aaa, dated 2026-10-06T16:12:24Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 4.4.0-CE-ubuntu24.04-r8 was cut (2026-11-25T22:04:51Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 1156b2752aaa, dated 2026-10-06T16:12:24Z (source.commit_epoch).",
     "source_prep": [
       "sed -i 's/^\\(\\s*\\)reproducibleFileOrder = false/\\1reproducibleFileOrder = true/; s/^\\(\\s*\\)preserveFileTimestamps = true/\\1preserveFileTimestamps = false/' build.gradle && grep -q 'reproducibleFileOrder = true' build.gradle && grep -q 'preserveFileTimestamps = false' build.gradle && ! grep -q 'preserveFileTimestamps = true' build.gradle"
     ],

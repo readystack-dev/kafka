@@ -28,7 +28,7 @@ RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
     { [ -z "$bad" ] || { echo "vendored debs not installed at their vendored version:$bad" >&2; false; }; } && \
     rm -rf /var/lib/apt/lists/* \
            /var/log/dpkg.log /var/log/alternatives.log /var/log/apt /var/cache/ldconfig/aux-cache /var/cache/fontconfig
-ARG SOURCE_DATE_EPOCH=1795200585
+ARG SOURCE_DATE_EPOCH=1795644291
 RUN (! getent passwd ubuntu >/dev/null || userdel --remove ubuntu) && groupadd -r -g 1000 kafka && useradd -r -u 1000 -g kafka -d /var/lib/kafka -m kafka && \
     : "${SOURCE_DATE_EPOCH:?SOURCE_DATE_EPOCH must be set for a reproducible build}" && \
     sed -ri "s/^([^:]*:[^:]*):[0-9]*:/\1:$((SOURCE_DATE_EPOCH/86400)):/" /etc/shadow && \
@@ -42,7 +42,7 @@ LABEL org.opencontainers.image.licenses="Apache-2.0"
 LABEL org.opencontainers.image.title="Apache Kafka"
 LABEL org.opencontainers.image.description="Apache Kafka is the open-source event streaming platform: durable, partitioned topics that producers write and consumer groups read at their own pace. This image runs one Kafka 4.4 node in KRaft mode (no ZooKeeper), built from source, with upstream's own Docker configuration interface."
 LABEL org.opencontainers.image.source="https://github.com/apache/kafka"
-LABEL org.opencontainers.image.version="4.4.0-CE-ubuntu24.04-r7"
+LABEL org.opencontainers.image.version="4.4.0-CE-ubuntu24.04-r8"
 LABEL org.opencontainers.image.revision="1156b2752aaa28eafc0b4c4d387e63356793268d"
 HEALTHCHECK --interval=30s --timeout=60s --start-period=60s \
   CMD /opt/kafka/bin/kafka-cluster.sh cluster-id --bootstrap-server localhost:9092 >/dev/null 2>&1 || exit 1

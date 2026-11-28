@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1795200585,
-    "tree_hash": "sha256:0e4c87f32af601192bc8bcf603d59770adb48922bf9b2d3b86bfcec4850e290a"
+    "source_date_epoch": 1795644291,
+    "tree_hash": "sha256:542ba3a4e31ae9ef11560ead94207720aa777eac6de5030783623d09253c6c7b"
   },
   "probe": {
     "exec": "/opt/kafka/bin/kafka-cluster.sh cluster-id --bootstrap-server localhost:9092 >/dev/null 2>&1",
@@ -31,8 +31,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:214975e4d4315d0c4802492efef3b328ad29711b58def399cc8f62d4601c305f",
-    "image_manifest_digest": "sha256:2a692a681e03e0f6455475ec53c4acd7aae08aebe7e4725cb2fc3c6af734764f",
-    "name": "docker.io/readystack/kafka:4.4.0-CE-ubuntu24.04-r7"
+    "config_digest": "sha256:09051b43f9157448520f37689a2bbc829590883b2f30c68ba33e37380fe54205",
+    "image_manifest_digest": "sha256:e9d63fb26f1b5e9e9218f3b678c98528947bcd5d7d8bf4754b1fe455d9369df7",
+    "name": "docker.io/readystack/kafka:4.4.0-CE-ubuntu24.04-r8"
   }
 }
