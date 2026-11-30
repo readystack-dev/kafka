@@ -1,4 +1,4 @@
-# Provenance — Apache Kafka (`4.4.0-CE-ubuntu24.04-r8`)
+# Provenance — Apache Kafka (`4.4.0-CE-ubuntu24.04-r9`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-java`; base image `eclipse-temurin:25-jre-noble`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1795644291` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1796071843` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/kafka:4.4.0-CE-ubuntu24.04-r8` — index digest `sha256:3af0dabb43bf276210232f6557efdb9b47c65c1980be406f891a010c0f0f7721` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:e9d63fb26f1b5e9e9218f3b678c98528947bcd5d7d8bf4754b1fe455d9369df7` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/kafka:4.4.0-CE-ubuntu24.04-r9` — index digest `sha256:81d74d0083044cbcf70215b58d7a378639401cc55dd9a2997131ee90985a7ba7` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:2fc41ea70083db74aa4343efafca4cd5bfaf2e7b2e714e14bde6b3e97e471fdc` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/kafka:4.4.0-CE-ubuntu24.04-r8`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/kafka:4.4.0-CE-ubuntu24.04-r9`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-kafka-4.4.0-CE-ubuntu24.04-r8.trail.json`, published beside this archive and signed with the release key (`ReadyStack-kafka-4.4.0-CE-ubuntu24.04-r8.trail.json.sigstore`), and readable at https://readystack.dev/products/kafka/trail/4.4.0-CE-ubuntu24.04-r8.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-kafka-4.4.0-CE-ubuntu24.04-r9.trail.json`, published beside this archive and signed with the release key (`ReadyStack-kafka-4.4.0-CE-ubuntu24.04-r9.trail.json.sigstore`), and readable at https://readystack.dev/products/kafka/trail/4.4.0-CE-ubuntu24.04-r9.
 

@@ -12,7 +12,7 @@
     }
   ],
   "build_method": "source-rebuild-java",
-  "chain_id": 1280,
+  "chain_id": 1312,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -27,7 +27,7 @@
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:f3dd0838e69b881cc382237d5901e74ae3705b1056ad964b2e0e523b174fef99",
+      "digest": "sha256:3c39d67240da0cba66135053dc9a2b904359007ad324b60a82831bb0a1625fb8",
       "ref": "eclipse-temurin:25-jre-noble",
       "role": "base"
     }
@@ -80,9 +80,9 @@
     ],
     "ref": "4.4.0-rc4",
     "repo": "https://github.com/apache/kafka",
-    "source_date_epoch": 1795644291,
+    "source_date_epoch": 1796071843,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 4.4.0-CE-ubuntu24.04-r8 was cut (2026-11-25T22:04:51Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 1156b2752aaa, dated 2026-10-06T16:12:24Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 4.4.0-CE-ubuntu24.04-r9 was cut (2026-11-30T20:50:43Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 1156b2752aaa, dated 2026-10-06T16:12:24Z (source.commit_epoch).",
     "source_prep": [
       "sed -i 's/^\\(\\s*\\)reproducibleFileOrder = false/\\1reproducibleFileOrder = true/; s/^\\(\\s*\\)preserveFileTimestamps = true/\\1preserveFileTimestamps = false/' build.gradle && grep -q 'reproducibleFileOrder = true' build.gradle && grep -q 'preserveFileTimestamps = false' build.gradle && ! grep -q 'preserveFileTimestamps = true' build.gradle"
     ],

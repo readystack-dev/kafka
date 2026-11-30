@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:e9d63fb26f1b5e9e9218f3b678c98528947bcd5d7d8bf4754b1fe455d9369df7
-config_digest=sha256:09051b43f9157448520f37689a2bbc829590883b2f30c68ba33e37380fe54205
-tag=readystack/kafka:4.4.0-CE-ubuntu24.04-r8
+image_manifest_digest=sha256:2fc41ea70083db74aa4343efafca4cd5bfaf2e7b2e714e14bde6b3e97e471fdc
+config_digest=sha256:9e779e73550f08ab7dcd4cc47bf30e2f0373ad27d405a3202324d51d494dcbd9
+tag=readystack/kafka:4.4.0-CE-ubuntu24.04-r9
 probe_port=9092
 probe_path=/
 probe_timeout=180
