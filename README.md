@@ -6,13 +6,13 @@
 
 # Apache Kafka: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/kafka:4.4.0-CE-ubuntu24.04-r9`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/kafka:4.4.0-CE-ubuntu24.04-r10`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [4.4.0-CE-ubuntu24.04-r9](https://github.com/readystack-dev/kafka/releases/tag/4.4.0-CE-ubuntu24.04-r9)
-- Image: [`docker.io/readystack/kafka:4.4.0-CE-ubuntu24.04-r9`](https://hub.docker.com/r/readystack/kafka/tags), manifest digest `sha256:2fc41ea70083db74aa4343efafca4cd5bfaf2e7b2e714e14bde6b3e97e471fdc`
+- Release: [4.4.0-CE-ubuntu24.04-r10](https://github.com/readystack-dev/kafka/releases/tag/4.4.0-CE-ubuntu24.04-r10)
+- Image: [`docker.io/readystack/kafka:4.4.0-CE-ubuntu24.04-r10`](https://hub.docker.com/r/readystack/kafka/tags), manifest digest `sha256:6eb56091f4e6883077e1f31ada4054aeb77782e65657f3735c15536efc8c9c89`
 - Product page: https://readystack.dev/products/kafka
 - Source and build recipe: https://readystack.dev/products/kafka/recipe
-- Build trail: https://readystack.dev/products/kafka/trail/4.4.0-CE-ubuntu24.04-r9
+- Build trail: https://readystack.dev/products/kafka/trail/4.4.0-CE-ubuntu24.04-r10
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=kafka
 
 ## The image
@@ -31,12 +31,12 @@ From the upstream project's own description: https://github.com/apache/kafka, ht
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-11-30 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-02 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
   - Docker Scout counts 91 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`kafka`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-11-30; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-12-02; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/kafka.
@@ -45,7 +45,7 @@ Apache Kafka is distributed under its upstream licence (Apache-2.0); the kit con
 
 ## Download
 
-From the [4.4.0-CE-ubuntu24.04-r9 release](https://github.com/readystack-dev/kafka/releases/tag/4.4.0-CE-ubuntu24.04-r9): `ReadyStack-kafka-4.4.0-CE-ubuntu24.04-r9.tar.gz` (939.1 MB), SHA-256 `0c1ea9f4a498de5a28376efef0bbc1b18fd2ac2faf03a56e33a17a951bdcd60a`.
+From the [4.4.0-CE-ubuntu24.04-r10 release](https://github.com/readystack-dev/kafka/releases/tag/4.4.0-CE-ubuntu24.04-r10): `ReadyStack-kafka-4.4.0-CE-ubuntu24.04-r10.tar.gz` (935.0 MB), SHA-256 `f6bc3499d63038bed34d4cc71ae72eff9abe666d16732de5fd46366426d016b2`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +57,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-kafka-4.4.0-CE-ubuntu24.04-r9.rebuild.json.sigstore ReadyStack-kafka-4.4.0-CE-ubuntu24.04-r9.rebuild.json
+  --bundle ReadyStack-kafka-4.4.0-CE-ubuntu24.04-r10.rebuild.json.sigstore ReadyStack-kafka-4.4.0-CE-ubuntu24.04-r10.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-kafka-4.4.0-CE-ubuntu24.04-r9.tar.gz
-cd 4.4.0-CE-ubuntu24.04-r9
+tar -xpzf ReadyStack-kafka-4.4.0-CE-ubuntu24.04-r10.tar.gz
+cd 4.4.0-CE-ubuntu24.04-r10
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-kafka-4.4.0-CE-ubuntu24.04-r9.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-kafka-4.4.0-CE-ubuntu24.04-r10.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
