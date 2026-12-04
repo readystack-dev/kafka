@@ -12,7 +12,7 @@
     }
   ],
   "build_method": "source-rebuild-java",
-  "chain_id": 1365,
+  "chain_id": 1478,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -80,9 +80,9 @@
     ],
     "ref": "4.4.0-rc4",
     "repo": "https://github.com/apache/kafka",
-    "source_date_epoch": 1796191654,
+    "source_date_epoch": 1796396747,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 4.4.0-CE-ubuntu24.04-r10 was cut (2026-12-02T06:07:34Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 1156b2752aaa, dated 2026-10-06T16:12:24Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 4.4.0-CE-ubuntu24.04-r11 was cut (2026-12-04T15:05:47Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 1156b2752aaa, dated 2026-10-06T16:12:24Z (source.commit_epoch).",
     "source_prep": [
       "sed -i 's/^\\(\\s*\\)reproducibleFileOrder = false/\\1reproducibleFileOrder = true/; s/^\\(\\s*\\)preserveFileTimestamps = true/\\1preserveFileTimestamps = false/' build.gradle && grep -q 'reproducibleFileOrder = true' build.gradle && grep -q 'preserveFileTimestamps = false' build.gradle && ! grep -q 'preserveFileTimestamps = true' build.gradle"
     ],
