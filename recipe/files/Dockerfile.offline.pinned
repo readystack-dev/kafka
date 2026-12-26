@@ -18,7 +18,7 @@ RUN mkdir -p "${GRADLE_USER_HOME:-/root/.gradle}/init.d" && printf '%s\n' 'allpr
 RUN cd /src && ./gradlew --no-daemon --offline --console=plain -PcommitId=1156b2752aaa28eafc0b4c4d387e63356793268d releaseTarGz
 RUN mkdir -p /opt/kafka && tar -xzf /src/core/build/distributions/kafka_2.13-4.4.0.tgz -C /opt/kafka --strip-components=1 && rm -rf /opt/kafka/site-docs
 RUN mkdir -p /opt/kafka/readystack-docker && cp /src/docker/resources/common-scripts/bash-config /src/docker/resources/common-scripts/configure /src/docker/resources/common-scripts/configureDefaults /src/docker/resources/common-scripts/run /src/docker/jvm/launch /opt/kafka/readystack-docker/ && sed -i '/SharedArchiveFile/d' /opt/kafka/readystack-docker/launch && ! grep -q SharedArchiveFile /opt/kafka/readystack-docker/launch
-FROM eclipse-temurin:25-jre-noble@sha256:04c0a4b8142d7076cdf29a1620086935887ecb45568a24fb881234863a94ef7a
+FROM eclipse-temurin:25-jre-noble@sha256:4d4dcd22a86e89648ddee73ca484ae307df38d26c33a7475fe0b0458d2da2c0e
 ENV DEBIAN_FRONTEND=noninteractive PATH=/opt/kafka/bin:/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
     set --; for f in /tmp/debs/*.deb; do [ -e "$f" ] && set -- "$@" "$f"; done; \
@@ -28,7 +28,7 @@ RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
     { [ -z "$bad" ] || { echo "vendored debs not installed at their vendored version:$bad" >&2; false; }; } && \
     rm -rf /var/lib/apt/lists/* \
            /var/log/dpkg.log /var/log/alternatives.log /var/log/apt /var/cache/ldconfig/aux-cache /var/cache/fontconfig
-ARG SOURCE_DATE_EPOCH=1796396747
+ARG SOURCE_DATE_EPOCH=1798251643
 RUN (! getent passwd ubuntu >/dev/null || userdel --remove ubuntu) && groupadd -r -g 1000 kafka && useradd -r -u 1000 -g kafka -d /var/lib/kafka -m kafka && \
     : "${SOURCE_DATE_EPOCH:?SOURCE_DATE_EPOCH must be set for a reproducible build}" && \
     sed -ri "s/^([^:]*:[^:]*):[0-9]*:/\1:$((SOURCE_DATE_EPOCH/86400)):/" /etc/shadow && \
@@ -42,7 +42,7 @@ LABEL org.opencontainers.image.licenses="Apache-2.0"
 LABEL org.opencontainers.image.title="Apache Kafka"
 LABEL org.opencontainers.image.description="Apache Kafka is the open-source event streaming platform: durable, partitioned topics that producers write and consumer groups read at their own pace. This image runs one Kafka 4.4 node in KRaft mode (no ZooKeeper), built from source, with upstream's own Docker configuration interface."
 LABEL org.opencontainers.image.source="https://github.com/readystack-dev/kafka"
-LABEL org.opencontainers.image.version="4.4.0-CE-ubuntu24.04-r11"
+LABEL org.opencontainers.image.version="4.4.0-CE-ubuntu24.04-r12"
 LABEL org.opencontainers.image.revision="1156b2752aaa28eafc0b4c4d387e63356793268d"
 LABEL readystack.upstream.source="https://github.com/apache/kafka"
 LABEL org.opencontainers.image.url="https://readystack.dev/products/kafka"

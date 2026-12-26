@@ -6,9 +6,9 @@
       "ref": "eclipse-temurin:25-jdk-noble@sha256:589ff4cc3f71aab462e7048a47a0d10edf57fbccde3fceea2281e610bf5880b4"
     },
     {
-      "digest": "sha256:5136db48248b6159e43f6f1ce535fa5d06eb8848f1afbb13d31f4ac1c7f8cc66",
-      "layout": "bases/eclipse-temurin_25-jre-noble_04c0a4b8142d.oci",
-      "ref": "eclipse-temurin:25-jre-noble@sha256:04c0a4b8142d7076cdf29a1620086935887ecb45568a24fb881234863a94ef7a"
+      "digest": "sha256:24dd15ea22d69a0e802f9ed1dea120a2778de842c327586c9395e47d57a8f788",
+      "layout": "bases/eclipse-temurin_25-jre-noble_4d4dcd22a86e.oci",
+      "ref": "eclipse-temurin:25-jre-noble@sha256:4d4dcd22a86e89648ddee73ca484ae307df38d26c33a7475fe0b0458d2da2c0e"
     }
   ],
   "engine": {
@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796396747,
-    "tree_hash": "sha256:1562c0607ce4c694970a24a5812cfc57e1889f7639bb580f334c755a65b61848"
+    "source_date_epoch": 1798251643,
+    "tree_hash": "sha256:746c90c7542e8e77116e2a7c8c6041ba6cbe6365996733b213256c4700ec06e7"
   },
   "probe": {
     "exec": "/opt/kafka/bin/kafka-cluster.sh cluster-id --bootstrap-server localhost:9092 >/dev/null 2>&1",
@@ -31,8 +31,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:e425743f906f53787f81bf815fbc79965971483b6dbdc72929c1f73cab192fd7",
-    "image_manifest_digest": "sha256:e2980e466d6cda1ef7f67fc73d457aa8f690d3800bec3d5f458619f9815cf199",
-    "name": "docker.io/readystack/kafka:4.4.0-CE-ubuntu24.04-r11"
+    "config_digest": "sha256:5a5fa2a88f13b9afc899cd9d7c3d8659f48243414dc3e28e44fa93fc0aa64963",
+    "image_manifest_digest": "sha256:7034f766101d615ef1fe9e3be674d549803af8d8992dab7536ef8e3c4efe4d6a",
+    "name": "docker.io/readystack/kafka:4.4.0-CE-ubuntu24.04-r12"
   }
 }

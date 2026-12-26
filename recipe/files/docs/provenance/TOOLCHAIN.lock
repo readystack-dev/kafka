@@ -1,18 +1,73 @@
 {
   "apt_refresh": [
     {
-      "min_version": "5.38.2-3.2ubuntu0.7",
+      "min_version": "5.38.2-3.2ubuntu0.9",
       "package": "perl-base",
-      "reason": "USN-9006-1: perl-base 5.38.2-3.2ubuntu0.6 -> 5.38.2-3.2ubuntu0.7"
+      "reason": "CVE-2026-139841, CVE-2026-139842, CVE-2026-139843, CVE-2026-139845 \u2026: perl-base 5.38.2-3.2ubuntu0.7 -> 5.38.2-3.2ubuntu0.9"
     },
     {
-      "min_version": "2.6.1-2ubuntu0.8",
+      "min_version": "2.6.1-2ubuntu0.10",
       "package": "libexpat1",
-      "reason": "USN-9276-1: libexpat1 2.6.1-2ubuntu0.7 -> 2.6.1-2ubuntu0.8"
+      "reason": "CVE-2026-141595, CVE-2026-141596, USN-9925-1: libexpat1 2.6.1-2ubuntu0.8 -> 2.6.1-2ubuntu0.10"
+    },
+    {
+      "min_version": "2.39-0ubuntu8.14",
+      "package": "libc-bin",
+      "reason": "CVE-2026-100290, CVE-2026-115819, CVE-2026-121758, CVE-2026-124024 \u2026: libc-bin 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.14"
+    },
+    {
+      "min_version": "2.39-0ubuntu8.14",
+      "package": "libc6",
+      "reason": "CVE-2026-100290, CVE-2026-115819, CVE-2026-121758, CVE-2026-124024 \u2026: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.14"
+    },
+    {
+      "min_version": "2.39-0ubuntu8.14",
+      "package": "locales",
+      "reason": "CVE-2026-100290, CVE-2026-115819, CVE-2026-121758, CVE-2026-124024 \u2026: locales 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.14"
+    },
+    {
+      "min_version": "1:4.13+dfsg1-4ubuntu3.4",
+      "package": "login",
+      "reason": "CVE-2026-150246: login 1:4.13+dfsg1-4ubuntu3.2 -> 1:4.13+dfsg1-4ubuntu3.4"
+    },
+    {
+      "min_version": "1:4.13+dfsg1-4ubuntu3.4",
+      "package": "passwd",
+      "reason": "CVE-2026-150246: passwd 1:4.13+dfsg1-4ubuntu3.2 -> 1:4.13+dfsg1-4ubuntu3.4"
+    },
+    {
+      "min_version": "14.2.0-4ubuntu2~24.04.2",
+      "package": "gcc-14-base",
+      "reason": "CVE-2026-102010: gcc-14-base 14.2.0-4ubuntu2~24.04.1 -> 14.2.0-4ubuntu2~24.04.2"
+    },
+    {
+      "min_version": "14.2.0-4ubuntu2~24.04.2",
+      "package": "libgcc-s1",
+      "reason": "CVE-2026-102010: libgcc-s1 14.2.0-4ubuntu2~24.04.1 -> 14.2.0-4ubuntu2~24.04.2"
+    },
+    {
+      "min_version": "14.2.0-4ubuntu2~24.04.2",
+      "package": "libstdc++6",
+      "reason": "CVE-2026-102010: libstdc++6 14.2.0-4ubuntu2~24.04.1 -> 14.2.0-4ubuntu2~24.04.2"
+    },
+    {
+      "min_version": "1.35+dfsg-3ubuntu0.5",
+      "package": "tar",
+      "reason": "CVE-2026-18477, CVE-2026-18508: tar 1.35+dfsg-3ubuntu0.4 -> 1.35+dfsg-3ubuntu0.5"
+    },
+    {
+      "min_version": "1.22.6ubuntu6.7",
+      "package": "dpkg",
+      "reason": "CVE-2026-91094: dpkg 1.22.6ubuntu6.6 -> 1.22.6ubuntu6.7"
+    },
+    {
+      "min_version": "1.5.5+dfsg2-2ubuntu0.1",
+      "package": "libzstd1",
+      "reason": "CVE-2026-124851: libzstd1 1.5.5+dfsg2-2build1.1 -> 1.5.5+dfsg2-2ubuntu0.1"
     }
   ],
   "build_method": "source-rebuild-java",
-  "chain_id": 1478,
+  "chain_id": 1494,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -27,7 +82,7 @@
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:04c0a4b8142d7076cdf29a1620086935887ecb45568a24fb881234863a94ef7a",
+      "digest": "sha256:4d4dcd22a86e89648ddee73ca484ae307df38d26c33a7475fe0b0458d2da2c0e",
       "ref": "eclipse-temurin:25-jre-noble",
       "role": "base"
     }
@@ -80,9 +135,9 @@
     ],
     "ref": "4.4.0-rc4",
     "repo": "https://github.com/apache/kafka",
-    "source_date_epoch": 1796396747,
+    "source_date_epoch": 1798251643,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 4.4.0-CE-ubuntu24.04-r11 was cut (2026-12-04T15:05:47Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 1156b2752aaa, dated 2026-10-06T16:12:24Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 4.4.0-CE-ubuntu24.04-r12 was cut (2026-12-26T02:20:43Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 1156b2752aaa, dated 2026-10-06T16:12:24Z (source.commit_epoch).",
     "source_prep": [
       "sed -i 's/^\\(\\s*\\)reproducibleFileOrder = false/\\1reproducibleFileOrder = true/; s/^\\(\\s*\\)preserveFileTimestamps = true/\\1preserveFileTimestamps = false/' build.gradle && grep -q 'reproducibleFileOrder = true' build.gradle && grep -q 'preserveFileTimestamps = false' build.gradle && ! grep -q 'preserveFileTimestamps = true' build.gradle"
     ],
